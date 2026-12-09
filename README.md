@@ -1,5 +1,11 @@
 # 🌤 Real-Time Weather Dashboard
 
+## 🌐 Live Demo
+
+**Visit Website:**
+https://priyadharshini993.github.io/Thiranex_Task4_WeatherDashboard/
+
+
 ## 📌 Project Overview
 The Real-Time Weather Dashboard is a web application that allows users to check current weather information for different cities.
 
